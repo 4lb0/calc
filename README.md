@@ -1,4 +1,4 @@
-# 🧮 [tiny calc](https://calc.dev.ar)
+# 🧮 [calc](https://calc.dev.ar)
 
 A simple calculator in your browser, because your browser is always open. No ads, no tracking.
 
